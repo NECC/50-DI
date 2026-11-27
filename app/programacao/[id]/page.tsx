@@ -253,6 +253,10 @@ Painel:
 <p>
 A mesa-redonda pretende promover uma reflexão informal e multidisciplinar sobre o impacto da IA na forma como pensamos, aprendemos e trabalhamos, explorando os desafios que esta transformação coloca à aprendizagem, ao pensamento crítico e ao discernimento humano, reunindo diferentes perspetivas, nomeadamente da história da informática, da inteligência artificial, da psicologia e dos estudantes, num formato de conversa aberta.
 </p>
+<br>
+<p>
+<img src="/27-nov-cartaz-mesa-redonda.jpg" alt="">
+</p>
 `,
   },
   {
