@@ -293,6 +293,26 @@ O encontro culminará com um jantar-convívio no Restaurante Panorâmico, propor
 <p>
 <img src="/9-12-2026.jpg" alt="DIAmanhã">
 </p>    
+<br>
+<br>
+<p align=justify>
+DI(Informatica)@UMinho: Um legado que projeta o futuro
+<br>
+<br>
+O Encontro DI Amanhã foi um momento de reflexão, partilha e construção coletiva sobre os desafios e oportunidades que temos pela frente. Com  rigor, método, inteligência e ambição.
+</p>
+<br>
+<p>
+<img src="/p9-12-2026-1.jpg" alt="DIAmanhã">
+<img src="/p9-12-2026-4.jpg" alt="DIAmanhã">
+<img src="/p9-12-2026-5.jpg" alt="DIAmanhã">
+<img src="/p9-12-2026-6.jpg" alt="DIAmanhã">
+<img src="/p9-12-2026-62.jpg" alt="DIAmanhã">
+<img src="/p9-12-2026-63.jpg" alt="DIAmanhã">
+<img src="/p9-12-2026-img.jpg" alt="DIAmanhã">
+</p>    
+
+<br>
 `,
   },
   {
