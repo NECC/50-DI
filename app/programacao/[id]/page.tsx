@@ -303,13 +303,7 @@ O Encontro DI Amanhã foi um momento de reflexão, partilha e construção colet
 </p>
 <br>
 <p>
-<img src="/p9-12-2026-1.jpg" alt="DIAmanhã">
-<img src="/p9-12-2026-4.jpg" alt="DIAmanhã">
-<img src="/p9-12-2026-5.jpg" alt="DIAmanhã">
-<img src="/p9-12-2026-6.jpg" alt="DIAmanhã">
-<img src="/p9-12-2026-62.jpg" alt="DIAmanhã">
-<img src="/p9-12-2026-63.jpg" alt="DIAmanhã">
-<img src="/p9-12-2026-img.jpg" alt="DIAmanhã">
+<a href="https://galeria.di.uminho.pt/?album=Encontro+DI+Amanh%C3%A3"><img src="/p9-12-2026-0.jpg" alt="DIAmanhã"></a>
 </p>    
 
 <br>
